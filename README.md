@@ -2,8 +2,7 @@
 ## 6910402332
 
 ## WEEK 1
-...................
-Setup git
+**Setup git**
 - git config user.name
  RatchanonRP"
 
