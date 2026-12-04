@@ -1,8 +1,10 @@
-# CS113 - 692
+# CS113 - 692 
 ## 6910402332
 
-## WEEK 1
-**Setup git**
+## 📌WEEK 1
+
+**⬇️ Setup Git**
+
 - git config user.name
  RatchanonRP"
 
