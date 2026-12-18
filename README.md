@@ -15,11 +15,20 @@
 
 Learning a Datatype and Calculate a variable
 
+**Git Credential**
+
+> echo "url=https://github.com" | git credential reject
+> git credential-cache exit
+> git config --list | grep credential
+
 ## 📌WEEK 2
-**⬇️ Setup Git**
 
 - Learning fgets(x, number, stdin)
 
 - Create variable char x[]
 
 - Warning '.\0' 
+
+## 📌WEEK 3
+**⬇️ Function() **
+argements -> parameters -> Return;
