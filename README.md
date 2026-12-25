@@ -32,3 +32,9 @@ Learning a Datatype and Calculate a variable
 ## 📌WEEK 3
 **⬇️ Function() **
 argements -> parameters -> Return;
+
+## 📌WEEK 4
+**⬇️ Array[] **
+Syntax
+arr[] = { , , };
+arr 2 miti
